@@ -1,0 +1,19 @@
+{
+  "name": "pi-feishu",
+  "version": "1.0.0",
+  "description": "Feishu/Lark adapter for pi coding agent — bridge Feishu group/private messages into pi sessions via WebSocket",
+  "type": "module",
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.60.0",
+    "smol-toml": "^1.6.1"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "typescript": "^6.0.3"
+  }
+}
